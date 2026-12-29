@@ -20,7 +20,7 @@
 |---|---|---|
 | [**Guilty Species**](https://github.com/RAYAXss/guilty_species) | Des créatures, des témoignages, un seul coupable : énigmes de pure logique | [Démo](https://guilty-species.vercel.app) |
 | [**Quiz_**](https://github.com/RAYAXss/quiz-maker) | Quiz en direct : on rejoint la partie par QR code depuis son téléphone | [Démo](https://quiz-maker-alpha-three.vercel.app) |
-| [**Time's Up!**](https://github.com/RAYAXss/timesup) | Le jeu d'ambiance en version web : 2 à 4 équipes, 3 manches | [Démo](https://timesup-dusky.vercel.app) |
+| [**Blablamime**](https://github.com/RAYAXss/Blablamime) | Le jeu d'ambiance en version web : 2 à 4 équipes, 3 manches | [Démo](https://blablamime.vercel.app) |
 
 ## 🧰 Applications
 
